@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+}
+
+/*Estilo del encabezado de mi sitio web*/
+
+header.HeaderInicio{
+    margin-top: 0px;
+}
+
+h1.page_title {
+    color: rgba(3, 0, 0, 0.9);
+    background-image: url("../img/mano-de-la-cosecha-del-hombre-chalking-grafico-en-la-pizarra.jpg");
+    background-size: cover;
+    padding: 50px;
+    text-align: center;
+    font-size: 3em;
+    margin: 0px;
+}
+
+h2{
+    color: white;
+}
+
+.mi-container {
+    justify-content: center;
+    width: 100%;
+    display: flex;
+    margin-top: 35px;
+}
+
+.main_content {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(3, 100, 3, 0.493);
+    border-radius: 30px;
+    width: 90%;
+    margin-right: 1%;
+}
+
+.main_content > div {
+    width: 30%;
+    padding: 20px;
+    text-align: center;
+}
+
+/*Estilo de los botones en el contenido de la página principal*/
+
+a.content_buton {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 5px;
+    background-color: rgba(223, 56, 56, 0.774);
+    border-radius: 10px;
+}
+a.content_buton:hover {
+    background-color: rgba(74, 187, 74, 0.788);
+}
+
+footer { 
+    background-color: rgba(3, 100, 3, 0.493);
+    padding: 30px;
+    margin-top: 34px;
+}
+
+.header-especial{
+    background-color: rgba(3, 100, 3, 0.493);
+    padding: 20px;
+    border-radius: 30px;
+    margin: 20px;
+    text-align: center;
+}
+
+.mi-container{
+    margin: 40px;
+    margin-top: 20px;
+}
