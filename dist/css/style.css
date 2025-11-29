@@ -66,7 +66,7 @@ footer {
 }
 
 .header-especial{
-    background-color: rgba(3, 100, 3, 0.493);
+    background-color: #0364037e;
     padding: 20px;
     border-radius: 30px;
     margin: 20px;
@@ -76,4 +76,10 @@ footer {
 .mi-container{
     margin: 40px;
     margin-top: 20px;
+}
+
+.accordion{
+    --bs-accordion-active-color: rgb(0, 0, 0);
+    --bs-accordion-active-bg: #63fc707c;
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.50rem #b4f8ba33;
 }
