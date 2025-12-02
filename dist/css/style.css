@@ -65,21 +65,32 @@ footer {
     margin-top: 34px;
 }
 
+
+/*ESTILO DE LA PAGINA CALCULO EN UNA VARIABLE*/
+
 .header-especial{
-    background-color: #0364037e;
+    background-color: #63fc707c;
     padding: 20px;
     border-radius: 30px;
     margin: 20px;
     text-align: center;
 }
 
-.mi-container{
-    margin: 40px;
-    margin-top: 20px;
-}
-
 .accordion{
     --bs-accordion-active-color: rgb(0, 0, 0);
     --bs-accordion-active-bg: #63fc707c;
     --bs-accordion-btn-focus-box-shadow: 0 0 0 0.50rem #b4f8ba33;
+}
+
+/*ESTILO DE LA PAGINA CALCULO EN VARIAS VARIABLES*/
+
+.mi-contenido{
+    margin: 20px;
+}
+
+div.introduccion{
+    border-radius: 30px;
+    margin: 20px;
+    background-color: #63fc705e;
+    padding: 10px;
 }

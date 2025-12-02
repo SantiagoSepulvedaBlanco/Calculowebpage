@@ -1,1 +1,127 @@
-ECHO está activado.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecuaciones Diferenciales</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header-especial">
+        <h1><strong>Ecuaciones Diferenciales</strong></h1>
+    </header>
+    <div class="mi-contenido">
+        <div class = "introduccion">
+            <p>El curso de Ecuaciones Diferenciales es el puente que conecta la teoría del cálculo con la realidad, enseñándonos a modelar y resolver matemáticamente los problemas de cambio y movimiento del mundo real. Desde el crecimiento de una población hasta el diseño de un circuito eléctrico o la trayectoria de un cohete, las Ecuaciones Diferenciales (ED) son el lenguaje fundamental de la física, la ingeniería y muchas otras ciencias. Aprenderás las técnicas analíticas, gráficas y numéricas esenciales para descifrar cómo evolucionan los sistemas a lo largo del tiempo.</p>
+        </div>
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">    
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Introducción y Conceptos Fundamentales
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Esta sección establece las bases teóricas del curso, definiendo qué son exactamente las Ecuaciones Diferenciales y cómo se clasifican, sentando el precedente sobre si un problema requiere una Ecuación Diferencial Ordinaria (EDO) o Parcial (EDP). El objetivo es comprender la naturaleza de una solución y la importancia del Problema de Valor Inicial (PVI), que nos garantiza que un sistema tiene una única solución si conocemos su estado al comienzo.</p>
+                        <div class="list-group">
+                            <a href="#" class="list-group-item list-group-item-action">Definiciones Clave</a>
+                            <a href="#" class="list-group-item list-group-item-action">Problemas de Valor Inicial (PVI)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Ecuaciones Diferenciales Ordinarias (EDO) de Primer Orden
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Las EDO de primer orden son la puerta de entrada a la resolución práctica, donde la función buscada y su primera derivada están relacionadas. Aquí se dominarán las técnicas elementales—como la separación de variables y el uso del factor integrante para EDO lineales—que permiten resolver problemas iniciales y esenciales como los modelos de crecimiento simple, el decaimiento radiactivo y el análisis de la respuesta transitoria en circuitos básicos.</p>
+                        <div class="list-group">
+                            <a href="#" class="list-group-item list-group-item-action">EDO Separables</a>
+                            <a href="#" class="list-group-item list-group-item-action">EDO Lineales</a>
+                            <a href="#" class="list-group-item list-group-item-action">EDO Exactas y Factores Integrantes</a>
+                            <a href="#" class="list-group-item list-group-item-action">EDO Homogéneas y de Bernoulli</a>
+                            <a href="#" class="list-group-item list-group-item-action">Métodos Numéricos (Introducción)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Ecuaciones Diferenciales Ordinarias (EDO) Lineales de Orden Superior
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Este apartado se enfoca en sistemas más complejos donde intervienen aceleraciones (segundas derivadas) u otras derivadas de orden superior, como el movimiento de un resorte o las vibraciones. La clave es el estudio de la ecuación característica para obtener la solución complementaria y el uso de métodos como Coeficientes Indeterminados y Variación de Parámetros para manejar la parte no homogénea (la "fuerza externa" del sistema).</p>
+                        <div class="list-group">
+                            <a href="#" class="list-group-item list-group-item-action">Teoría Fundamental</a>
+                            <a href="#" class="list-group-item list-group-item-action">EDO Homogéneas con Coeficientes Constantes</a>
+                            <a href="#" class="list-group-item list-group-item-action">EDO No Homogéneas</a>
+                            <a href="#" class="list-group-item list-group-item-action">EDO de Coeficientes Variables (Introducción)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        Transformada de Laplace
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>La Transformada de Laplace es una poderosa herramienta operativa que nos permite cambiar el dominio de una EDO con coeficientes constantes de la variable $t$ (tiempo) a una variable auxiliar $s$ (frecuencia). Esto transforma la ED en una simple ecuación algebraica, facilitando enormemente la resolución de Problemas de Valor Inicial en ingeniería, especialmente para el análisis de sistemas y circuitos sometidos a entradas discontinuas como pulsos o señales escalón.</p>
+                        <div class="list-group">
+                            <a href="#" class="list-group-item list-group-item-action">Definición y Propiedades</a>
+                            <a href="#" class="list-group-item list-group-item-action">Funciones Especiales</a>
+                            <a href="#" class="list-group-item list-group-item-action">Resolución de PVI</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                        Sistemas de Ecuaciones Diferenciales Lineales
+                    </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Al estudiar sistemas, pasamos de una sola ED para una sola variable a múltiples ED interconectadas para varias funciones que interactúan entre sí. La solución se aborda utilizando técnicas de álgebra lineal, principalmente a través del cálculo de valores y vectores propios, que son fundamentales para analizar el comportamiento a largo plazo y la estabilidad de sistemas acoplados, como modelos biológicos de interacción entre especies o sistemas mecánicos con masas enlazadas.</p>
+                        <div class="list-group">
+                            <a href="#" class="list-group-item list-group-item-action">Método de Eliminación</a>
+                            <a href="#" class="list-group-item list-group-item-action">Método de Valores y Vectores Propios (Eigenvalores/Eigenvectores)</a>
+                            <a href="#" class="list-group-item list-group-item-action">Plano Fase (Análisis Cualitativo)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                        Series de Potencias y Funciones Especiales
+                    </button>
+                </h2>
+                <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Esta es la parte más avanzada y se utiliza cuando las EDO presentan coeficientes variables complejos, impidiendo el uso de métodos elementales. La estrategia consiste en proponer la solución como una serie de potencias (un polinomio infinito), lo cual conduce al descubrimiento de funciones especiales como las de Bessel y Legendre. Estas soluciones son vitales en la física matemática y la ingeniería para resolver problemas en geometrías no cartesianas, como distribuciones de calor o campos eléctricos en cilindros y esferas.</p>
+                        <div class="list-group">
+                            <a href="#" class="list-group-item list-group-item-action">Soluciones en Series de Potencias</a>
+                            <a href="#" class="list-group-item list-group-item-action">Puntos Ordinarios y Singulares</a>
+                            <a href="#" class="list-group-item list-group-item-action">Método de Frobenius</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

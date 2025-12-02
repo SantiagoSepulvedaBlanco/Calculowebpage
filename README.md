@@ -1,1 +1,1 @@
-ECHO está activado.
+Este es un proyecto en el que se busca recopilar los temas y conceptos visto en un curso completo de cálculo.
