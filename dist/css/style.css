@@ -10,7 +10,7 @@ header.HeaderInicio{
 }
 
 h1.page_title {
-    color: rgba(3, 0, 0, 0.9);
+    color: rgb(0, 0, 0);
     background-image: url("../img/mano-de-la-cosecha-del-hombre-chalking-grafico-en-la-pizarra.jpg");
     background-size: cover;
     padding: 50px;
@@ -19,8 +19,10 @@ h1.page_title {
     margin: 0px;
 }
 
-h2{
+h2.inicio_subtitulo{
     color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
 }
 
 .mi-container {
@@ -61,8 +63,10 @@ a.content_buton:hover {
 
 footer { 
     background-color: rgba(3, 100, 3, 0.493);
-    padding: 30px;
-    margin-top: 34px;
+    padding: 20px;
+    margin-top: 40px;
+    bottom: 0;
+    width: 100%;
 }
 
 
@@ -86,6 +90,7 @@ footer {
 
 .mi-contenido{
     margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 div.introduccion{
@@ -93,4 +98,23 @@ div.introduccion{
     margin: 20px;
     background-color: #63fc705e;
     padding: 10px;
+}
+
+.mi-contenido-temas{
+    margin: 20px;
+}
+
+.header-temas{
+    margin: 20px;
+    padding: 10px;
+    background-color: #63fc707c;
+    text-align: center;
+    border-radius: 30px;
+}
+
+.contenidos{
+    margin-bottom: 10px;
+    border-radius: 30px;
+    padding: 10px;
+    background-color: aqua;
 }
